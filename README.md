@@ -373,18 +373,7 @@ Project ini dapat digunakan untuk:
 - Prediksi potensi nilai ekspor berbasis machine learning.
 - Portfolio data analyst, data engineer, dan BI developer.
 
-## Nilai Portfolio
 
-Project ini menunjukkan kemampuan dalam:
-
-- Web dashboard development dengan Flask.
-- Scraping dan browser automation.
-- Integrasi API dan parsing file.
-- Database design dan SQL schema management.
-- Background job management.
-- Data pipeline untuk perdagangan internasional.
-- Machine learning deployment dalam dashboard.
-- Pengemasan aplikasi agar mudah dijalankan di device baru.
 
 ## Author
 
